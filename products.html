@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products | Suchitra Behera</title>
+<link rel="stylesheet" href="products.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">
+    <img src="IMG_20160616_000506_180-3.JPG" alt="Suchitra Behera">
+    <span>Suchitra Behera</span>
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <h2>Product Listing</h2>
+
+  <div class="filter-sort">
+    <label>Filter:</label>
+    <select id="categoryFilter" onchange="filterProducts()">
+      <option value="all">All</option>
+      <option value="tech">Tech</option>
+      <option value="fashion">Fashion</option>
+    </select>
+
+    <label>Sort:</label>
+    <select id="sortProducts" onchange="sortProducts()">
+      <option value="default">Default</option>
+      <option value="priceLow">Price: Low to High</option>
+      <option value="priceHigh">Price: High to Low</option>
+    </select>
+  </div>
+
+  <div id="productList" class="product-list"></div>
+</main>
+
+<footer class="footer">
+  <div class="social">
+    <p>Connect with me:</p>
+    <a href="mailto:suchitrabehera039@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/suchitra-behera-b12491246/" target="_blank">LinkedIn</a>
+    <a href="https://github.com/Suchi1902" target="_blank">GitHub</a>
+  </div>
+</footer>
+
+<script src="products.js"></script>
+</body>
+</html>
